@@ -6,7 +6,7 @@
 
 🇬🇧 **English** | [🇹🇷 Türkçe](README.tr.md)
 
-[![Status](https://img.shields.io/badge/Source_Code-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MTEmr)
+[![Status](https://img.shields.io/badge/Source_Code-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MEmretoprak)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Flutter](https://img.shields.io/badge/Flutter-Cross--Platform-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-EF_Core_10-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
@@ -133,4 +133,4 @@ The synchronized Flutter client (`stajyertakip_flutter`) implements dedicated sc
 
 ## Contact & Demo
 
-Interested in a technical walkthrough or live demo? Feel free to reach out via [GitHub (@MTEmr)](https://github.com/MTEmr).
+Interested in a technical walkthrough or live demo? Feel free to reach out via [GitHub (@MEmretoprak)](https://github.com/MEmretoprak).

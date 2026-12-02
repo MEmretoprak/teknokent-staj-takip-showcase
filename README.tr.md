@@ -6,7 +6,7 @@
 
 [🇬🇧 English](README.md) | 🇹🇷 **Türkçe**
 
-[![Durum](https://img.shields.io/badge/Kaynak_Kod-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MTEmr)
+[![Durum](https://img.shields.io/badge/Kaynak_Kod-Private-1f2937?style=for-the-badge&logo=github)](https://github.com/MEmretoprak)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Flutter](https://img.shields.io/badge/Flutter-%C3%87apraz_Platform-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-EF_Core_10-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
@@ -133,4 +133,4 @@ Senkronize Flutter istemcisi (`stajyertakip_flutter`) her üç rol için özel e
 
 ## İletişim ve Demo
 
-Teknik detaylar veya canlı demo için [GitHub (@MTEmr)](https://github.com/MTEmr) üzerinden iletişime geçebilirsiniz.
+Teknik detaylar veya canlı demo için [GitHub (@MEmretoprak)](https://github.com/MEmretoprak) üzerinden iletişime geçebilirsiniz.
